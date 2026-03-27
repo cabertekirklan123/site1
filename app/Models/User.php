@@ -11,7 +11,8 @@ class User extends Model
     protected $fillable = [
         'username', 
         'password', 
-        'gender'
+        'gender',
+        'jobid'
     ];
     
     // HIDE these fields from JSON responses
